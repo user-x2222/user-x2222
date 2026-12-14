@@ -1,16 +1,14 @@
-## Hi there 👋
+# Сәлем, мен Asko 👋
+Колледж студенті, Frontend-әзірлеуші. HTML, CSS, JavaScript үйреніп жатырмын.
 
-<!--
-**user-x2222/user-x2222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Өзім туралы
+Мен Астанаданмын. Веб-сайт жасауға қызығамын. Алғашқы жобам — жеке портфолио сайтым.
 
-Here are some ideas to get you started:
+## Дағдылар
+HTML · CSS · JavaScript · Git · GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Жобалар
+- [My Portfolio](https://user-x2222.github.io/my-portfolio) — жеке портфолио сайтым
+
+## Байланыс
+- GitHub: https://github.com/user-x2222
